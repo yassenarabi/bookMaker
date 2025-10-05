@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bookmark</title>
+    <link rel="stylesheet" href="file css/all.min.css">
+    <link rel="stylesheet" href="file css/bootstrap.min.css">
+    <link rel="stylesheet" href="file css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <section class="container">
+        <h1 class="text-center hed my-5">Bookmarker</h1>
+        <p>.........................................................................................................................................................................................................................................................................................................................................................................................</p>
+        <h2 class="text-center clr my-3"><i class="fa-solid fa-bookmark"></i><span> Bookmark your favorite sites</span> <span><i class="fa-solid fa-bookmark"></i></span></h2>
+        <label for="">
+            <i class="fa-solid fa-book"></i>
+            <span class="fw-bold text-capitalize">site name</span>
+        </label>
+        <input type="text"class="form-control my-2" placeholder="Bookmark Name" id="BookName">
+        <label for="">
+            <i class="fa-solid fa-link"></i>
+            <span class="fw-bold text-capitalize">Site URL</span>
+        </label>
+        <input type="text"class="form-control my-2" placeholder="Website URL" id="BookURL">
+       <div class="wid mx-auto ">
+        <button class="btn btn-danger widbtn my-2" onclick="addBook()" >supmit</button>
+       </div>
+       <p>.........................................................................................................................................................................................................................................................................................................................................................................................</p>
+       <div>
+        <div class="row bg-white  py-2 " >
+            <div class="col-md-6 col-lg-3 fw-bold">
+                Index
+            </div>
+            <div class="col-md-6 col-lg-3 fw-bold">
+                Website Name
+            </div>
+            <div class="col-md-6 col-lg-3 fw-bold">
+                Visit
+            </div>
+            <div class="col-md-6 col-lg-3 fw-bold">
+                Delete
+            </div>
+          
+        </div>
+        <div class="row bg-white py-2" id="rowData">
+           
+           </div>
+       </div>
+    </section>
+
+
+    <script src="./file js/bootstrap.bundle.min.js"></script>
+    <script src="./file js/main.js"></script>
+</body>
+</html>
